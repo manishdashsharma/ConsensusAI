@@ -1,0 +1,21 @@
+/* Sidebar styles are mostly in App.css */
+/* These are supplementary styles */
+
+.no-conversations {
+  text-align: center;
+  padding: var(--space-2xl) var(--space-lg);
+  color: var(--color-text-tertiary);
+  animation: fadeIn var(--transition-slow) ease-out;
+}
+
+.no-conversations p {
+  font-size: 1rem;
+  margin-bottom: var(--space-sm);
+  color: var(--color-text-secondary);
+}
+
+.no-conversations span {
+  font-size: 0.85rem;
+  color: var(--color-text-tertiary);
+  font-style: italic;
+}

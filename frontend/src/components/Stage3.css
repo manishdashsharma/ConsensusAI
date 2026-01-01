@@ -1,0 +1,56 @@
+.stage3 {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(212, 175, 55, 0.03));
+  border-color: var(--color-accent-gold);
+  box-shadow: var(--shadow-glow);
+}
+
+.stage3::before {
+  background: linear-gradient(90deg, var(--color-stage3), var(--color-accent-gold-dim));
+}
+
+.stage3 .stage-title::before {
+  content: '✨';
+}
+
+.final-response {
+  background: var(--color-bg-tertiary);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.final-response::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent-gold), transparent);
+}
+
+.chairman-label {
+  color: var(--color-accent-gold);
+  font-size: 0.8rem;
+  font-family: 'SF Mono', 'Monaco', 'Consolas', monospace;
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.chairman-label::before {
+  content: '👑';
+  font-size: 1rem;
+}
+
+.final-text {
+  color: var(--color-text-primary);
+  line-height: 1.8;
+  font-size: 1rem;
+}
