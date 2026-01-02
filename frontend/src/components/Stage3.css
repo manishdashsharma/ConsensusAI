@@ -1,11 +1,6 @@
 .stage3 {
-  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(212, 175, 55, 0.03));
-  border-color: var(--color-accent-gold);
-  box-shadow: var(--shadow-glow);
-}
-
-.stage3::before {
-  background: linear-gradient(90deg, var(--color-stage3), var(--color-accent-gold-dim));
+  background: var(--color-surface);
+  border-color: var(--color-accent);
 }
 
 .stage3 .stage-title::before {
@@ -13,32 +8,20 @@
 }
 
 .final-response {
-  background: var(--color-bg-tertiary);
+  background: var(--color-bg-secondary);
   padding: var(--space-xl);
   border-radius: var(--radius-lg);
-  border: 1px solid rgba(212, 175, 55, 0.3);
-  position: relative;
-  overflow: hidden;
-}
-
-.final-response::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--color-accent-gold), transparent);
+  border: 1px solid var(--color-border);
 }
 
 .chairman-label {
-  color: var(--color-accent-gold);
-  font-size: 0.8rem;
-  font-family: 'SF Mono', 'Monaco', 'Consolas', monospace;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
   margin-bottom: var(--space-md);
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.05em;
   display: flex;
   align-items: center;
   gap: var(--space-xs);
@@ -46,11 +29,11 @@
 
 .chairman-label::before {
   content: '👑';
-  font-size: 1rem;
+  font-size: 0.875rem;
 }
 
 .final-text {
   color: var(--color-text-primary);
-  line-height: 1.8;
-  font-size: 1rem;
+  line-height: 1.7;
+  font-size: 0.9375rem;
 }

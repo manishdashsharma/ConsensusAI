@@ -170,3 +170,26 @@ def update_conversation_title(conversation_id: str, title: str):
 
     conversation["title"] = title
     save_conversation(conversation)
+
+
+def delete_conversation(conversation_id: str) -> bool:
+    """
+    Delete a conversation from storage.
+
+    Args:
+        conversation_id: Conversation identifier
+
+    Returns:
+        True if deleted successfully, False otherwise
+    """
+    path = get_conversation_path(conversation_id)
+
+    if not os.path.exists(path):
+        return False
+
+    try:
+        os.remove(path)
+        return True
+    except Exception as e:
+        print(f"Failed to delete conversation {conversation_id}: {e}")
+        return False

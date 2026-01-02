@@ -3,19 +3,17 @@
 
 .no-conversations {
   text-align: center;
-  padding: var(--space-2xl) var(--space-lg);
+  padding: var(--space-xl) var(--space-md);
   color: var(--color-text-tertiary);
-  animation: fadeIn var(--transition-slow) ease-out;
 }
 
 .no-conversations p {
-  font-size: 1rem;
-  margin-bottom: var(--space-sm);
+  font-size: 0.875rem;
+  margin-bottom: var(--space-xs);
   color: var(--color-text-secondary);
 }
 
 .no-conversations span {
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   color: var(--color-text-tertiary);
-  font-style: italic;
 }
